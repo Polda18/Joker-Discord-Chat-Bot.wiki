@@ -1,5 +1,5 @@
-**[** <!-- [GitLocalize.com repository](https://gitlocalize.com/repo/3898)
-| -->[Project websites](https://polda18.github.io/Joker-Discord-Chat-Bot)
+**[** [GitLocalize.com repository](https://gitlocalize.com/repo/3908)
+| [Project websites](https://polda18.github.io/Joker-Discord-Chat-Bot)
 | [Author websites](http://czghost.4fan.cz/)
 | [Discord invite](https://discord.gg/YcDkrFU) **]**
 
