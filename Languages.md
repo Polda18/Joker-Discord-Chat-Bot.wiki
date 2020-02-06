@@ -1,8 +1,9 @@
-[![gitlocalized ](https://gitlocalize.com/repo/3898/whole_project/badge.svg)](https://gitlocalize.com/repo/3898/whole_project?utm_source=badge)
+<!-- [![gitlocalized ](https://gitlocalize.com/repo/3898/whole_project/badge.svg)](https://gitlocalize.com/repo/3898/whole_project?utm_source=badge) -->
 
 See this list of language codes. Not all languages are installed and available. The list of available locale languages will hopefully grow as more people contribute their own translations. List of locale codes is lifted from [English Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 
-This project also uses [GitLocalize.com](https://gitlocalize.com/repo/3898/) API for translations. You can submit your translations here. Always reffer to the table below. If you cannot your language from the table below in GitLocalize API, let me or their support know, they'll add it for you. General language identifier isn't supported where it maps to a specific default country code (for English, it is `en-US`).
+~~This project also uses [GitLocalize.com](https://gitlocalize.com/repo/3898/) API for translations. You can submit your translations here. Always reffer to the table below. If you cannot your language from the table below in GitLocalize API, let me or their support know, they'll add it for you. General language identifier isn't supported where it maps to a specific default country code (for English, it is `en-US`).~~  
+_(GitLocalize repository was deleted until I have enough informations on how to run git branches properly)_
 
 I'll accept even incomplete translations, where it is at least 75% filled in. I know it's sometimes hard to guess the exact translation for certain phrases. GitLocalize also offers a professional translation specialist for you in case you're stuck. Although this service may be paid.
 
