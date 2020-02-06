@@ -1,4 +1,4 @@
-<!-- [![gitlocalized ](https://gitlocalize.com/repo/3898/whole_project/badge.svg)](https://gitlocalize.com/repo/3898/whole_project?utm_source=badge) -->
+[![gitlocalized ](https://gitlocalize.com/repo/3908/whole_project/badge.svg)](https://gitlocalize.com/repo/3908/whole_project?utm_source=badge)
 
 See this list of language codes. Not all languages are installed and available. The list of available locale languages will hopefully grow as more people contribute their own translations. List of locale codes is lifted from [English Wikipedia](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes).
 
