@@ -3,4 +3,4 @@
 | [Author websites](http://czghost.4fan.cz/)
 | [Discord invite](https://discord.gg/YcDkrFU) **]**
 
-&copy; Marek Poláček (CZghost, [Polda18](https://github.com/Polda18)), 2020
+&copy; Marek Poláček (CZghost/[Polda18](https://github.com/Polda18)), 2020
